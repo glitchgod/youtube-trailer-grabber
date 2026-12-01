@@ -6,6 +6,15 @@
     "overview": "Finds each movie's trailer on YouTube and saves it where Jellyfin picks it up as a local trailer.",
     "owner": "YouTube Trailer Grabber",
     "category": "Metadata",
-    "versions": []
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial release: finds each movie's trailer on YouTube (metadata link first, then a scored search) and saves it as a trailers folder or -trailer file, with quality 360p to 8K or best, weekday time windows and days off, no downloading while someone is watching, speed presets, optional YouTube sign-in (upload a cookies.txt, saved with the included YouTube Cookie Saver browser extension), a live queue showing the YouTube link being grabbed, a Not found tab with manual links and recheck, held copies with restore, History, Test search and clean-up tools.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/glitchgod/youtube-trailer-grabber/releases/download/v1.0.0.0/YouTubeTrailerGrabber_1.0.0.0.zip",
+        "checksum": "3db0b8baf28d97781c4e6086d4e3ccd7",
+        "timestamp": "2026-12-01T05:25:41Z"
+      }
+    ]
   }
 ]
