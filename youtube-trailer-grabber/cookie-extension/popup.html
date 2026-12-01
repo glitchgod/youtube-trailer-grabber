@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>YouTube Cookie Saver</title>
+<style>
+  body { font-family: system-ui, sans-serif; width: 300px; margin: 0; padding: 14px; background: #101010; color: #eee; font-size: 13px; }
+  h1 { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
+  p { margin: 6px 0; line-height: 1.4; }
+  .ok { color: #4caf50; font-weight: 600; }
+  .no { color: #e53935; font-weight: 600; }
+  .dim { opacity: .7; font-size: 12px; }
+  button { width: 100%; margin-top: 10px; padding: 9px; border: 0; border-radius: 4px; background: #00a4dc; color: #fff; font-size: 14px; cursor: pointer; }
+  button:disabled { background: #555; cursor: default; }
+</style>
+</head>
+<body>
+  <h1>YouTube Cookie Saver</h1>
+  <p id="state">Checking…</p>
+  <button id="save" disabled>Save cookies.txt</button>
+  <p id="result"></p>
+  <p class="dim">Use it in a private window signed in to a spare account, then close that window without signing out. The file signs in as you: don't share it. Upload it in Jellyfin under YouTube Trailer Grabber &gt; Trailer settings &gt; YouTube sign-in.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
